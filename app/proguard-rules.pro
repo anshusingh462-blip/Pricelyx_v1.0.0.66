@@ -1,0 +1,8 @@
+-keep class com.pricelyx.app.model.** { *; }
+-keep class com.pricelyx.app.engine.** { *; }
+-keep class com.pricelyx.app.widget.** { *; }
+-keep class com.pricelyx.app.service.** { *; }
+-keep class com.google.mlkit.** { *; }
+-keep class androidx.biometric.** { *; }
+-keep class com.google.android.gms.ads.** { *; }
+-keepattributes *Annotation*,Signature,InnerClasses

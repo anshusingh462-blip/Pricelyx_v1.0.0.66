@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pricelyx</string>
+    <string name="accessibility_service_description">Opt-in on-device helper that reads public product titles on supported shopping apps to alert you when a lower price is found.</string>
+</resources>

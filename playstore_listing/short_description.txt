@@ -1,0 +1,1 @@
+Device-only price tracker, deal score, landed cost math & encrypted spend vault.

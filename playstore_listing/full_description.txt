@@ -1,0 +1,9 @@
+Pricelyx is a privacy-first, decentralized, device-only price intelligence and savings assistant for Android Phones and Tablets.
+
+KEY FEATURES:
+• Z-Wave Deal Score & Inflation Detector: Spot pre-sale price spikes and silent MRP hikes instantly.
+• Weibull Drop Forecast: Estimate 7-, 15-, and 30-day price drop odds with patience-threshold tuning.
+• True Landed Cost & Card-Cap Math: Factor shipping, coupons, monthly card caps, GST ITC, and EMI interest.
+• Return-Window & Warranty Locker: Track return deadlines, serial numbers, and redacted receipt images locally.
+• Local Media & Receipt Editor: Preview product clips and redact sensitive PII on warranty photos on-device.
+• AES-256-GCM Encrypted Vault: Export, restore, or merge price snapshots peer-to-peer with zero cloud servers.
